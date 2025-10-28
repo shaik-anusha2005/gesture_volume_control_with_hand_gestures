@@ -1,0 +1,95 @@
+/* controller/static/controller/style.css */
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(12px);
+    max-width: 420px;
+    width: 90%;
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-3px);
+}
+
+h1 {
+    font-weight: 600;
+    font-size: 26px;
+    letter-spacing: 0.5px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #cfd8dc;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+button {
+    width: 160px;
+    border: none;
+    outline: none;
+    padding: 12px 0;
+    margin: 10px;
+    font-size: 15px;
+    border-radius: 30px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: white;
+}
+
+button#start {
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+}
+
+button#start:hover {
+    background: linear-gradient(90deg, #0098ff, #005ce6);
+    transform: translateY(-2px);
+}
+
+button#stop {
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+}
+
+button#stop:hover {
+    background: linear-gradient(90deg, #e33457, #cc2a2a);
+    transform: translateY(-2px);
+}
+
+#status {
+    margin-top: 20px;
+    font-weight: 500;
+    font-size: 16px;
+    color: #00e676;
+}
+
+#status.error {
+    color: #ff5252;
+}
+
+footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #bbb;
+    font-size: 13px;
+}
